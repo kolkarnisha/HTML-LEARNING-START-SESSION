@@ -1,0 +1,134 @@
+DIFFERENCE BETWEEN ANDROID AND iOS APPLICATION DEVELOPMENT & DEPLOYMENT
+
+1. APPLICATION DEVELOPMENT
+
+ANDROID:
+- Developed by Google.
+- Programming languages: Kotlin and Java.
+- Development tool: Android Studio.
+- Supported development systems: Windows, Linux, and macOS.
+- UI development: Jetpack Compose and XML.
+- Testing: Android Emulator and physical devices.
+- Application formats: APK and AAB.
+- Supports devices from multiple manufacturers.
+
+iOS:
+- Developed by Apple.
+- Programming languages: Swift and Objective-C.
+- Development tool: Xcode.
+- Native development generally requires macOS.
+- UI development: SwiftUI and UIKit.
+- Testing: iOS Simulator and physical Apple devices.
+- Application format: IPA.
+- Supports Apple devices.
+
+
+2. APPLICATION DEPLOYMENT
+
+ANDROID DEPLOYMENT:
+Step 1: Develop the application using Android Studio.
+Step 2: Test using an emulator or physical Android device.
+Step 3: Generate a signed Android App Bundle (AAB).
+Step 4: Create a Google Play Console developer account.
+Step 5: Upload the application.
+Step 6: Complete store listing and policy requirements.
+Step 7: Complete required testing and submit for review.
+Step 8: Publish after approval.
+
+iOS DEPLOYMENT:
+Step 1: Develop the application using Xcode.
+Step 2: Test using an iOS Simulator or physical device.
+Step 3: Configure code signing and provisioning.
+Step 4: Enroll in the Apple Developer Program.
+Step 5: Archive and upload the application.
+Step 6: Configure the application in App Store Connect.
+Step 7: Submit the application for Apple's review.
+Step 8: Release the application after approval.
+
+
+3. CROSS-PLATFORM DEVELOPMENT
+
+We can develop Android and iOS applications using a shared codebase.
+
+Popular frameworks:
+
+Flutter:
+- Programming language: Dart.
+- Supports Android and iOS.
+
+React Native:
+- Programming languages: JavaScript and TypeScript.
+- Supports Android and iOS.
+
+.NET MAUI:
+- Programming language: C#.
+- Supports Android and iOS.
+
+Note:
+Even with a shared codebase, platform-specific testing,
+configuration, signing, and deployment are required.
+
+
+4. BACKEND DEVELOPMENT
+
+Both Android and iOS applications can use the same backend.
+
+Example: Jobnex Mobile Application
+
+Frontend:
+Flutter (Android + iOS)
+
+Backend:
+Python + FastAPI
+
+Database:
+MySQL
+
+Communication:
+REST APIs
+
+The Android and iOS applications communicate with the same
+backend to access application data and services.
+
+
+5. IMPORTANT DIFFERENCES
+
+Android:
+- Uses Kotlin or Java.
+- Uses Android Studio.
+- Distributed through Google Play Store.
+- Supports many device manufacturers.
+- Uses APK or AAB packages.
+
+iOS:
+- Uses Swift or Objective-C.
+- Uses Xcode.
+- Distributed through Apple App Store.
+- Supports Apple devices.
+- Uses IPA packages.
+
+
+6. INTERVIEW-READY ANSWER
+
+Sir, the major difference between Android and iOS application
+development lies in their programming languages, development
+environments, operating systems, and deployment procedures.
+
+Android applications are primarily developed using Kotlin
+or Java with Android Studio, whereas iOS applications are
+developed using Swift with Xcode.
+
+For deployment, Android applications are generally published
+through the Google Play Store, while iOS applications are
+published through the Apple App Store.
+
+Both platforms have different testing, signing, security,
+and application review requirements.
+
+However, using cross-platform frameworks like Flutter or
+React Native, we can develop applications for both platforms
+using a shared codebase.
+
+Additionally, both Android and iOS applications can use the
+same backend services, such as Python FastAPI, MySQL, and
+REST APIs.
